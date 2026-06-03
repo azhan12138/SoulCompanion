@@ -1,10 +1,38 @@
 # SoulCompanion
 
-SoulCompanion 是一个轻量化桌面陪伴项目原型。它把大语言模型包装成常驻桌面的“小伙伴”：可以聊天、显示可选 GIF/图片形象、记住用户的日常与偏好，并根据情绪状态调整回复风格。
+<p align="center">
+  <img src="assets/pet.gif" alt="SoulCompanion default pet" width="120">
+</p>
 
-![对话展示](展示图片/对话展示.png)
+<p align="center">
+  <strong>一个可以常驻桌面的轻量化 AI 陪伴小伙伴。</strong>
+</p>
 
-![待机展示](展示图片/待机展示.png)
+<p align="center">
+  <a href="#快速开始">快速开始</a> ·
+  <a href="#配置模型">配置模型</a> ·
+  <a href="#头像资源">自定义形象</a> ·
+  <a href="#测试与评估">测试</a>
+</p>
+
+SoulCompanion 把大语言模型包装成常驻桌面的“小伙伴”：可以聊天、显示可选 GIF/图片形象、记住用户的日常与偏好，并根据情绪状态调整回复风格。
+
+## 效果预览
+
+| 聊天模式 | 待机模式 |
+|---|---|
+| <img src="展示图片/对话展示.png" alt="SoulCompanion 聊天窗口展示" width="520"> | <img src="展示图片/待机展示.png" alt="SoulCompanion 待机窗口展示" width="260"> |
+
+## 功能速览
+
+| 能力 | 说明 |
+|---|---|
+| 桌面陪伴 | PySide6 透明置顶窗口，支持聊天、拖动、待机/展开。 |
+| 自定义形象 | 本地网页选择器扫描 `图片库/`，按分类展示 GIF/图片。 |
+| 模型切换 | 支持 Mock、OpenAI、DeepSeek、SiliconFlow 和 OpenAI-compatible API。 |
+| 分层记忆 | 短期上下文、长期记忆检索、用户画像、重要事件回忆提示。 |
+| 情绪状态 | 维护亲密度、心情、能量，并影响回复风格和窗口状态。 |
+| 今日总结 | 支持生成当天陪伴总结，并导出 Markdown 日志。 |
 
 当前版本已经包含：
 
