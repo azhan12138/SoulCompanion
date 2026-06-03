@@ -1,0 +1,33 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+dist/
+build/
+*.egg-info/
+src/*.egg-info/
+data/
+*.db
+
+# Course/private drafting artifacts.
+paper_ch6_ch7_draft.*
+展示.md
+python
+
+# Local editor/assistant state.
+.claude/
+.vscode/
+
+# Local avatar libraries can be large or copyrighted.
+# Keep only the empty example library and its instructions.
+图片库/**
+!图片库/
+!图片库/.gitkeep
+!图片库/README.md
+!图片库/动物形象/
+!图片库/动物形象/.gitkeep
